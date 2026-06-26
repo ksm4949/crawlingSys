@@ -141,3 +141,7 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# local verification artifacts
+.next-dev*.log
+.playwright-cli/
