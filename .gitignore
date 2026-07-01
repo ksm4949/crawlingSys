@@ -145,3 +145,4 @@ vite.config.ts.timestamp-*
 # local verification artifacts
 .next-dev*.log
 .playwright-cli/
+.worktrees/
