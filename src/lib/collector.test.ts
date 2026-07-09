@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { mergeAnnouncements } from "./collector";
+import { closeExpiredAnnouncements, mergeAnnouncements } from "./collector";
 import type { AnnouncementRecord, ParsedAnnouncement } from "./types";
 
 const now = "2026-06-26T09:00:00.000Z";
@@ -15,7 +15,6 @@ function existing(overrides: Partial<AnnouncementRecord> = {}): AnnouncementReco
     application_start_date: "2026-06-01",
     application_end_date: "2026-06-30",
     detail_url: "https://example.com/notice/1",
-    support_amount_text: null,
     first_seen_at: "2026-06-25T09:00:00.000Z",
     last_seen_at: "2026-06-25T09:00:00.000Z",
     status_changed_at: null,
@@ -35,7 +34,6 @@ function parsed(overrides: Partial<ParsedAnnouncement> = {}): ParsedAnnouncement
     application_start_date: "2026-06-01",
     application_end_date: "2026-06-30",
     detail_url: "https://example.com/notice/2",
-    support_amount_text: null,
     ...overrides
   };
 }
@@ -84,5 +82,27 @@ describe("mergeAnnouncements", () => {
       raw_status: "마감",
       status_changed_at: now
     });
+  });
+
+  it("closes open announcements whose application end date has passed", () => {
+    const result = closeExpiredAnnouncements(
+      [
+        existing({ id: "expired-id", application_end_date: "2026-06-30" }),
+        existing({ id: "today-id", application_end_date: "2026-07-01" }),
+        existing({ id: "closed-id", normalized_status: "CLOSED", application_end_date: "2026-06-30" })
+      ],
+      "2026-07-01",
+      now
+    );
+
+    expect(result.closedRecords).toHaveLength(1);
+    expect(result.closedRecords[0]).toMatchObject({
+      id: "expired-id",
+      raw_status: "접수마감",
+      normalized_status: "CLOSED",
+      status_changed_at: now,
+      updated_at: now
+    });
+    expect(result.statusChangedCount).toBe(1);
   });
 });

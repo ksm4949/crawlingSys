@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "createdAt": "2026-07-01T07:51:07.377Z",
+  "updatedAt": "2026-07-01T07:51:07.377Z",
+  "briefPath": ".omo/ulw-loop/ux-qa-rubric-team/brief.md",
+  "goalsPath": ".omo/ulw-loop/ux-qa-rubric-team/goals.json",
+  "ledgerPath": ".omo/ulw-loop/ux-qa-rubric-team/ledger.jsonl",
+  "codexGoalMode": "aggregate",
+  "goals": [
+    {
+      "id": "G001",
+      "title": "모바일에서 페이지 스크롤이 막히면 하단 콘텐츠에 접근할 수 없다.",
+      "objective": "모바일에서 페이지 스크롤이 막히면 하단 콘텐츠에 접근할 수 없다.",
+      "status": "pending",
+      "successCriteria": [
+        {
+          "id": "C001",
+          "scenario": "happy path for: 모바일에서 페이지 스크롤이 막히면 하단 콘텐츠에 접근할 수 없다.",
+          "userModel": "happy",
+          "expectedEvidence": "Replace via revise_criterion with observable happy-path proof for goal 1.",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C002",
+          "scenario": "edge case (boundary/empty/malformed)",
+          "userModel": "edge",
+          "expectedEvidence": "Replace via revise_criterion with boundary or malformed-input proof for: 모바일에서 페이지 스크롤이 막히면 하단 콘텐츠에 접근할 수 없다..",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C003",
+          "scenario": "regression: adjacent surface still works",
+          "userModel": "regression",
+          "expectedEvidence": "Replace via revise_criterion with regression proof for neighboring behavior after: 모바일에서 페이지 스크롤이 막히면 하단 콘텐츠에 접근할 수 없다..",
+          "essential": false,
+          "capturedEvidence": null,
+          "status": "pending"
+        }
+      ],
+      "attempt": 0,
+      "createdAt": "2026-07-01T07:51:07.377Z",
+      "updatedAt": "2026-07-01T07:51:07.377Z"
+    },
+    {
+      "id": "G002",
+      "title": "태블릿/모바일에서 고정 폭 테이블이 좁은 화면보다 넓어 핵심 열이 잘릴 수 있다.",
+      "objective": "태블릿/모바일에서 고정 폭 테이블이 좁은 화면보다 넓어 핵심 열이 잘릴 수 있다.",
+      "status": "pending",
+      "successCriteria": [
+        {
+          "id": "C001",
+          "scenario": "happy path for: 태블릿/모바일에서 고정 폭 테이블이 좁은 화면보다 넓어 핵심 열이 잘릴 수 있다.",
+          "userModel": "happy",
+          "expectedEvidence": "Replace via revise_criterion with observable happy-path proof for goal 2.",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C002",
+          "scenario": "edge case (boundary/empty/malformed)",
+          "userModel": "edge",
+          "expectedEvidence": "Replace via revise_criterion with boundary or malformed-input proof for: 태블릿/모바일에서 고정 폭 테이블이 좁은 화면보다 넓어 핵심 열이 잘릴 수 있다..",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C003",
+          "scenario": "regression: adjacent surface still works",
+          "userModel": "regression",
+          "expectedEvidence": "Replace via revise_criterion with regression proof for neighboring behavior after: 태블릿/모바일에서 고정 폭 테이블이 좁은 화면보다 넓어 핵심 열이 잘릴 수 있다..",
+          "essential": false,
+          "capturedEvidence": null,
+          "status": "pending"
+        }
+      ],
+      "attempt": 0,
+      "createdAt": "2026-07-01T07:51:07.377Z",
+      "updatedAt": "2026-07-01T07:51:07.377Z"
+    },
+    {
+      "id": "G003-lint-generated-worktree",
+      "title": "lint는 generated/worktree 산출물을 제외하지 않으면 실제 앱 소스가 아닌 파일에서 실패할 수 있다.",
+      "objective": "lint는 generated/worktree 산출물을 제외하지 않으면 실제 앱 소스가 아닌 파일에서 실패할 수 있다.",
+      "status": "pending",
+      "successCriteria": [
+        {
+          "id": "C001",
+          "scenario": "happy path for: lint는 generated/worktree 산출물을 제외하지 않으면 실제 앱 소스가 아닌 파일에서 실패할 수 있다.",
+          "userModel": "happy",
+          "expectedEvidence": "Replace via revise_criterion with observable happy-path proof for goal 3.",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C002",
+          "scenario": "edge case (boundary/empty/malformed)",
+          "userModel": "edge",
+          "expectedEvidence": "Replace via revise_criterion with boundary or malformed-input proof for: lint는 generated/worktree 산출물을 제외하지 않으면 실제 앱 소스가 아닌 파일에서 실패할 수 있다..",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C003",
+          "scenario": "regression: adjacent surface still works",
+          "userModel": "regression",
+          "expectedEvidence": "Replace via revise_criterion with regression proof for neighboring behavior after: lint는 generated/worktree 산출물을 제외하지 않으면 실제 앱 소스가 아닌 파일에서 실패할 수 있다..",
+          "essential": false,
+          "capturedEvidence": null,
+          "status": "pending"
+        }
+      ],
+      "attempt": 0,
+      "createdAt": "2026-07-01T07:51:07.377Z",
+      "updatedAt": "2026-07-01T07:51:07.377Z"
+    },
+    {
+      "id": "G004",
+      "title": "문서 요구사항 체크리스트의 모든 핵심 흐름이 브라우저에서 재현된다.",
+      "objective": "문서 요구사항 체크리스트의 모든 핵심 흐름이 브라우저에서 재현된다.",
+      "status": "pending",
+      "successCriteria": [
+        {
+          "id": "C001",
+          "scenario": "happy path for: 문서 요구사항 체크리스트의 모든 핵심 흐름이 브라우저에서 재현된다.",
+          "userModel": "happy",
+          "expectedEvidence": "Replace via revise_criterion with observable happy-path proof for goal 4.",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C002",
+          "scenario": "edge case (boundary/empty/malformed)",
+          "userModel": "edge",
+          "expectedEvidence": "Replace via revise_criterion with boundary or malformed-input proof for: 문서 요구사항 체크리스트의 모든 핵심 흐름이 브라우저에서 재현된다..",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C003",
+          "scenario": "regression: adjacent surface still works",
+          "userModel": "regression",
+          "expectedEvidence": "Replace via revise_criterion with regression proof for neighboring behavior after: 문서 요구사항 체크리스트의 모든 핵심 흐름이 브라우저에서 재현된다..",
+          "essential": false,
+          "capturedEvidence": null,
+          "status": "pending"
+        }
+      ],
+      "attempt": 0,
+      "createdAt": "2026-07-01T07:51:07.377Z",
+      "updatedAt": "2026-07-01T07:51:07.377Z"
+    },
+    {
+      "id": "G005-390px-768px-1440px-fresh-screenshot",
+      "title": "390px, 768px, 1440px fresh screenshot에서 접근 불가 영역이 없다.",
+      "objective": "390px, 768px, 1440px fresh screenshot에서 접근 불가 영역이 없다.",
+      "status": "pending",
+      "successCriteria": [
+        {
+          "id": "C001",
+          "scenario": "happy path for: 390px, 768px, 1440px fresh screenshot에서 접근 불가 영역이 없다.",
+          "userModel": "happy",
+          "expectedEvidence": "Replace via revise_criterion with observable happy-path proof for goal 5.",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C002",
+          "scenario": "edge case (boundary/empty/malformed)",
+          "userModel": "edge",
+          "expectedEvidence": "Replace via revise_criterion with boundary or malformed-input proof for: 390px, 768px, 1440px fresh screenshot에서 접근 불가 영역이 없다..",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C003",
+          "scenario": "regression: adjacent surface still works",
+          "userModel": "regression",
+          "expectedEvidence": "Replace via revise_criterion with regression proof for neighboring behavior after: 390px, 768px, 1440px fresh screenshot에서 접근 불가 영역이 없다..",
+          "essential": false,
+          "capturedEvidence": null,
+          "status": "pending"
+        }
+      ],
+      "attempt": 0,
+      "createdAt": "2026-07-01T07:51:07.377Z",
+      "updatedAt": "2026-07-01T07:51:07.377Z"
+    },
+    {
+      "id": "G006-cjk-clipping-blocker",
+      "title": "CJK 깨짐, clipping, 의미 없는 줄바꿈 blocker가 없다.",
+      "objective": "CJK 깨짐, clipping, 의미 없는 줄바꿈 blocker가 없다.",
+      "status": "pending",
+      "successCriteria": [
+        {
+          "id": "C001",
+          "scenario": "happy path for: CJK 깨짐, clipping, 의미 없는 줄바꿈 blocker가 없다.",
+          "userModel": "happy",
+          "expectedEvidence": "Replace via revise_criterion with observable happy-path proof for goal 6.",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C002",
+          "scenario": "edge case (boundary/empty/malformed)",
+          "userModel": "edge",
+          "expectedEvidence": "Replace via revise_criterion with boundary or malformed-input proof for: CJK 깨짐, clipping, 의미 없는 줄바꿈 blocker가 없다..",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C003",
+          "scenario": "regression: adjacent surface still works",
+          "userModel": "regression",
+          "expectedEvidence": "Replace via revise_criterion with regression proof for neighboring behavior after: CJK 깨짐, clipping, 의미 없는 줄바꿈 blocker가 없다..",
+          "essential": false,
+          "capturedEvidence": null,
+          "status": "pending"
+        }
+      ],
+      "attempt": 0,
+      "createdAt": "2026-07-01T07:51:07.377Z",
+      "updatedAt": "2026-07-01T07:51:07.377Z"
+    },
+    {
+      "id": "G007",
+      "title": "검색, 상태 필터, 페이지네이션, 상세 링크가 실제 데이터로 동작한다.",
+      "objective": "검색, 상태 필터, 페이지네이션, 상세 링크가 실제 데이터로 동작한다.",
+      "status": "pending",
+      "successCriteria": [
+        {
+          "id": "C001",
+          "scenario": "happy path for: 검색, 상태 필터, 페이지네이션, 상세 링크가 실제 데이터로 동작한다.",
+          "userModel": "happy",
+          "expectedEvidence": "Replace via revise_criterion with observable happy-path proof for goal 7.",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C002",
+          "scenario": "edge case (boundary/empty/malformed)",
+          "userModel": "edge",
+          "expectedEvidence": "Replace via revise_criterion with boundary or malformed-input proof for: 검색, 상태 필터, 페이지네이션, 상세 링크가 실제 데이터로 동작한다..",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C003",
+          "scenario": "regression: adjacent surface still works",
+          "userModel": "regression",
+          "expectedEvidence": "Replace via revise_criterion with regression proof for neighboring behavior after: 검색, 상태 필터, 페이지네이션, 상세 링크가 실제 데이터로 동작한다..",
+          "essential": false,
+          "capturedEvidence": null,
+          "status": "pending"
+        }
+      ],
+      "attempt": 0,
+      "createdAt": "2026-07-01T07:51:07.377Z",
+      "updatedAt": "2026-07-01T07:51:07.377Z"
+    },
+    {
+      "id": "G008-npm-run-build",
+      "title": "`npm run build`가 통과하고 검증 명령의 실패가 앱 소스 문제인지 산출물 포함 문제인지 구분되어 있다.",
+      "objective": "`npm run build`가 통과하고 검증 명령의 실패가 앱 소스 문제인지 산출물 포함 문제인지 구분되어 있다.",
+      "status": "pending",
+      "successCriteria": [
+        {
+          "id": "C001",
+          "scenario": "happy path for: `npm run build`가 통과하고 검증 명령의 실패가 앱 소스 문제인지 산출물 포함 문제인지 구분되어 있다.",
+          "userModel": "happy",
+          "expectedEvidence": "Replace via revise_criterion with observable happy-path proof for goal 8.",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C002",
+          "scenario": "edge case (boundary/empty/malformed)",
+          "userModel": "edge",
+          "expectedEvidence": "Replace via revise_criterion with boundary or malformed-input proof for: `npm run build`가 통과하고 검증 명령의 실패가 앱 소스 문제인지 산출물 포함 문제인지 구분되어 있다..",
+          "essential": true,
+          "capturedEvidence": null,
+          "status": "pending"
+        },
+        {
+          "id": "C003",
+          "scenario": "regression: adjacent surface still works",
+          "userModel": "regression",
+          "expectedEvidence": "Replace via revise_criterion with regression proof for neighboring behavior after: `npm run build`가 통과하고 검증 명령의 실패가 앱 소스 문제인지 산출물 포함 문제인지 구분되어 있다..",
+          "essential": false,
+          "capturedEvidence": null,
+          "status": "pending"
+        }
+      ],
+      "attempt": 0,
+      "createdAt": "2026-07-01T07:51:07.377Z",
+      "updatedAt": "2026-07-01T07:51:07.377Z"
+    }
+  ],
+  "codexObjective": "Complete the durable ulw-loop plan in .omo/ulw-loop/ux-qa-rubric-team/goals.json, including later accepted/appended stories, under the original brief constraints; use .omo/ulw-loop/ux-qa-rubric-team/ledger.jsonl as the audit trail."
+}

@@ -2,67 +2,104 @@
 
 ## 1. 작성 기준
 
-이 문서는 `PRD.md`, `기능명세서.md`, `데이터흐름도.md`, `ERD.md`, `권한정책.md`의 MVP 범위를 기준으로 작성한다.
+이 문서는 현재 `src/app/api/**/route.ts`, `src/lib/api.ts`, `src/lib/auth.ts`, `src/lib/types.ts` 구현을 기준으로 작성한다.
 
 ## 2. 가정
 
-- 구현된 API route가 문서에 명시되어 있지 않으므로, 아래 경로는 MVP 요구사항을 만족하기 위한 제안 경로다.
-- 대시보드 조회 API와 수집 실행 API는 권한을 분리한다.
-- MVP에서는 화면 로그인과 사용자별 권한을 구현하지 않는다.
-- 수동 수집 API를 공개 URL로 제공하는 경우 비밀키 검사를 적용한다.
+- 조회 API는 Supabase Auth access token을 `Authorization: Bearer <token>` 헤더로 받는다.
+- 관리자 API는 `user_profiles.role = admin`인 사용자만 호출할 수 있다.
+- `POST /api/collections/run`은 관리자 토큰 또는 `COLLECTION_SECRET` Bearer 토큰으로 호출할 수 있다.
 - 공고 생성, 갱신, 상태 변경은 수집 실행 흐름에서만 수행한다.
-- 사용자가 대시보드에서 공고나 수집 이력을 직접 생성, 수정, 삭제하는 API는 제공하지 않는다.
+- 사용자가 직접 수정할 수 있는 공고 관련 데이터는 즐겨찾기와 메모뿐이다.
 
 ## 3. API 구성
 
 ```mermaid
 flowchart TD
-    U["내부 담당자"] -->|"GET /api/announcements"| A["공고 목록 조회 API"]
+    U["인증 사용자"] -->|"GET /api/auth/profile"| P["프로필 조회 API"]
+    U -->|"GET /api/announcements"| A["공고 목록 조회 API"]
     U -->|"GET /api/dashboard/summary"| S["대시보드 요약 조회 API"]
-    M["관리자용 수동 실행자"] -->|"POST /api/collections/run"| R["수집 실행 API"]
-    C["Vercel Cron"] -->|"POST /api/collections/run"| R
+    U -->|"GET/POST/DELETE /api/favorites"| F["즐겨찾기 API"]
+    U -->|"GET /api/collections/targets"| T["수집 대상 조회 API"]
+
+    AD["관리자"] -->|"POST /api/collections/run"| R["수집 실행 API"]
+    AD -->|"GET /api/collections/runs"| L["수집 로그 API"]
+    AD -->|"POST /api/collections/targets"| CT["수집 대상 생성 API"]
+    C["Vercel Cron 또는 외부 스케줄러"] -->|"POST /api/collections/run + COLLECTION_SECRET"| R
 
     A --> DB[("Supabase Postgres")]
     S --> DB
-    R --> F["수집 실행 함수"]
-    F --> W["스마트공장사업관리시스템 사업공고 목록 요청"]
     F --> DB
+    T --> DB
+    L --> DB
+    CT --> DB
+    R --> K["수집 실행 함수"]
+    K --> SF["스마트공장 목록 요청"]
+    K --> NIPA["NIPA 목록 요청"]
+    K --> DB
 ```
 
 ## 4. 엔드포인트 요약
 
 | Method | Path | 목적 | 권한 |
 | --- | --- | --- | --- |
-| `GET` | `/api/announcements` | 공고 목록 조회, 공고명 검색, 상태 필터 | 비공개 URL 접근 사용자 |
-| `GET` | `/api/dashboard/summary` | 요약 카드, 최근 수집 정보, 상태 분포, 마감 임박 공고 조회 | 비공개 URL 접근 사용자 |
-| `POST` | `/api/collections/run` | 자동 또는 수동 수집 실행 | Vercel Cron 또는 비밀키를 가진 관리자용 수동 실행자 |
+| `GET` | `/api/auth/profile` | 현재 사용자 프로필과 역할 조회 | 인증 사용자 |
+| `GET` | `/api/announcements` | 공고 목록 조회, 공고명 검색, 상태/출처 필터 | 인증 사용자 |
+| `GET` | `/api/dashboard/summary` | 요약 카드, 최근 수집 정보, 상태 분포, 마감 임박 공고 조회 | 인증 사용자 |
+| `GET` | `/api/favorites` | 내 즐겨찾기 공고 ID와 메모 조회 | 인증 사용자 |
+| `POST` | `/api/favorites` | 즐겨찾기 등록 또는 메모 저장 | 인증 사용자 |
+| `DELETE` | `/api/favorites` | 즐겨찾기 해제 | 인증 사용자 |
+| `GET` | `/api/collections/targets` | 수집 대상 목록 조회 | 인증 사용자 |
+| `POST` | `/api/collections/targets` | 수집 대상 생성 | 관리자 |
+| `GET` | `/api/collections/runs` | 최근 수집 로그 조회 | 관리자 |
+| `POST` | `/api/collections/run` | 전체 또는 대상별 수집 실행 | 관리자 또는 수집 비밀키 |
 
 ## 5. 공통 규칙
-
-```mermaid
-flowchart TD
-    A["클라이언트 요청"] --> B{API 유형}
-    B -->|"조회 API"| C["저장된 공고와 수집 이력 조회"]
-    B -->|"수집 실행 API"| D{비밀키 필요?}
-    D -->|"예"| E{비밀키 일치?}
-    E -->|"아니오"| F["401 Unauthorized"]
-    E -->|"예"| G["수집 실행"]
-    D -->|"아니오"| G
-    C --> H["200 OK"]
-    G --> H
-```
 
 | 항목 | 규칙 |
 | --- | --- |
 | 응답 형식 | JSON |
 | 날짜/시간 | ISO 8601 문자열 |
+| 인증 헤더 | `Authorization: Bearer <token>` |
 | 상태 값 | `OPEN`, `UPCOMING`, `CLOSED` |
 | 수집 결과 값 | `SUCCESS`, `FAILED` |
-| 비밀 정보 | DB 연결 정보와 API 비밀키는 환경변수로 관리 |
+| 사용자 역할 | `admin`, `user` |
+| 비밀 정보 | Supabase 키와 수집 비밀키는 환경변수로 관리 |
 
-## 6. `GET /api/announcements`
+```mermaid
+flowchart TD
+    A["클라이언트 요청"] --> B{API 유형}
+    B -->|"인증 조회 API"| C{Bearer 토큰 유효?}
+    B -->|"관리자 API"| D{admin 역할?}
+    B -->|"수집 실행 API"| E{COLLECTION_SECRET 일치 또는 admin?}
+    C -->|"아니오"| X["401 Unauthorized"]
+    D -->|"아니오"| Y["401 Unauthorized 또는 403 Forbidden"]
+    E -->|"아니오"| Y
+    C -->|"예"| OK["200 OK"]
+    D -->|"예"| OK
+    E -->|"예"| OK
+```
 
-공고 목록을 조회한다. 공고명 검색과 상태 필터를 지원한다.
+## 6. `GET /api/auth/profile`
+
+현재 Supabase 세션 사용자의 프로필을 조회한다. 프로필이 없으면 `user` 역할로 생성한다.
+
+### Response
+
+```json
+{
+  "user": {
+    "id": "uuid",
+    "email": "user@example.com",
+    "name": "user@example.com",
+    "role": "user"
+  }
+}
+```
+
+## 7. `GET /api/announcements`
+
+공고 목록을 조회한다. 공고명 검색, 상태 필터, 출처 필터를 지원한다.
 
 ### Query
 
@@ -70,59 +107,16 @@ flowchart TD
 | --- | --- | --- | --- |
 | `keyword` | string | 아니오 | 공고명 검색어 |
 | `status` | string | 아니오 | `OPEN`, `UPCOMING`, `CLOSED` 중 하나 |
-| `source` | string | 아니오 | 출처 사이트 코드. 기본 대상은 `SMART_FACTORY` |
-
-### 처리 흐름
-
-```mermaid
-sequenceDiagram
-    participant Client as 대시보드
-    participant API as GET /api/announcements
-    participant DB as Supabase Postgres
-
-    Client->>API: 공고 목록 요청
-    API->>API: keyword, status, source 조건 확인
-    API->>DB: 공고 목록 조회
-    DB-->>API: 공고 목록
-    API-->>Client: 200 OK
-```
+| `source` | string | 아니오 | 출처 이름. 예: `스마트공장`, `NIPA` |
 
 ### Response
-
-```mermaid
-classDiagram
-    class AnnouncementListResponse {
-        Announcement items
-    }
-
-    class Announcement {
-        string id
-        string source
-        string title
-        string organization
-        string raw_status
-        string normalized_status
-        string application_start_date
-        string application_end_date
-        string detail_url
-        string first_seen_at
-        string last_seen_at
-        string status_changed_at
-        string created_at
-        string updated_at
-    }
-
-    AnnouncementListResponse "1" --> "*" Announcement
-```
-
-### 예시 응답
 
 ```json
 {
   "items": [
     {
       "id": "uuid",
-      "source": "SMART_FACTORY",
+      "source": "스마트공장",
       "title": "2026년 스마트공장 지원사업 공고",
       "organization": "스마트공장사업관리시스템",
       "raw_status": "접수중",
@@ -140,7 +134,14 @@ classDiagram
 }
 ```
 
-## 7. `GET /api/dashboard/summary`
+### 오류
+
+| 상태 | 조건 |
+| --- | --- |
+| `400` | `status`가 허용된 표준 상태가 아님 |
+| `401` | 인증 토큰 없음 또는 유효하지 않음 |
+
+## 8. `GET /api/dashboard/summary`
 
 대시보드 상단 요약 카드와 우측 정보 패널에 필요한 데이터를 조회한다.
 
@@ -148,68 +149,9 @@ classDiagram
 
 | 이름 | 타입 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `source` | string | 아니오 | 출처 사이트 코드. 기본 대상은 `SMART_FACTORY` |
-
-### 처리 흐름
-
-```mermaid
-sequenceDiagram
-    participant Client as 대시보드
-    participant API as GET /api/dashboard/summary
-    participant DB as Supabase Postgres
-
-    Client->>API: 요약 정보 요청
-    API->>DB: 상태별 공고 수 조회
-    API->>DB: 최근 수집 이력 조회
-    API->>DB: 마감 임박 공고 조회
-    DB-->>API: 요약 데이터
-    API-->>Client: 200 OK
-```
+| `source` | string | 아니오 | 출처 이름. 없으면 전체 기준 |
 
 ### Response
-
-```mermaid
-classDiagram
-    class DashboardSummaryResponse {
-        StatusSummary status_summary
-        CollectionRun latest_collection_run
-        Announcement closing_soon
-    }
-
-    class StatusSummary {
-        int open_count
-        int upcoming_count
-        int closed_count
-        int new_count
-        int status_changed_count
-    }
-
-    class CollectionRun {
-        string id
-        string source
-        string started_at
-        string finished_at
-        string status
-        int found_count
-        int new_count
-        int status_changed_count
-        string error_message
-    }
-
-    class Announcement {
-        string id
-        string title
-        string normalized_status
-        string application_end_date
-        string detail_url
-    }
-
-    DashboardSummaryResponse --> StatusSummary
-    DashboardSummaryResponse --> CollectionRun
-    DashboardSummaryResponse "1" --> "*" Announcement
-```
-
-### 예시 응답
 
 ```json
 {
@@ -222,7 +164,7 @@ classDiagram
   },
   "latest_collection_run": {
     "id": "uuid",
-    "source": "SMART_FACTORY",
+    "source": "스마트공장",
     "started_at": "2026-06-25T09:00:00+09:00",
     "finished_at": "2026-06-25T09:00:10+09:00",
     "status": "SUCCESS",
@@ -231,158 +173,216 @@ classDiagram
     "status_changed_count": 1,
     "error_message": null
   },
-  "closing_soon": [
+  "closing_soon": []
+}
+```
+
+## 9. `/api/favorites`
+
+사용자별 관심 공고와 메모를 관리한다.
+
+### `GET /api/favorites`
+
+```json
+{
+  "announcement_ids": ["announcement-uuid"],
+  "favorites": [
     {
-      "id": "uuid",
-      "title": "2026년 스마트공장 지원사업 공고",
-      "normalized_status": "OPEN",
-      "application_end_date": "2026-06-30",
-      "detail_url": "https://example.com/notice/1"
+      "announcement_id": "announcement-uuid",
+      "memo": "검토 필요"
     }
   ]
 }
 ```
 
-## 8. `POST /api/collections/run`
+즐겨찾기 테이블이 아직 없는 환경에서는 빈 배열을 반환한다.
 
-Vercel Cron 또는 관리자용 수동 실행자가 수집 실행 함수를 호출한다.
+### `POST /api/favorites`
 
-### Header
+즐겨찾기를 등록하거나 메모를 저장한다. 같은 사용자와 공고 조합은 upsert로 처리한다.
 
-| 이름 | 필수 | 설명 |
-| --- | --- | --- |
-| `Authorization` | 조건부 | 공개 URL로 수동 실행 API를 제공하는 경우 `Bearer {secret}` 형식으로 전달 |
+```json
+{
+  "announcement_id": "announcement-uuid",
+  "memo": "검토 필요"
+}
+```
 
-### Request Body
+### `DELETE /api/favorites`
+
+즐겨찾기를 해제한다. `memo`는 생략할 수 있다.
+
+```json
+{
+  "announcement_id": "announcement-uuid"
+}
+```
+
+### 오류
+
+| 상태 | 조건 |
+| --- | --- |
+| `400` | `announcement_id`가 없거나 `memo` 타입이 문자열이 아님 |
+| `401` | 인증 토큰 없음 또는 유효하지 않음 |
+| `500` | 즐겨찾기 저장 또는 삭제 실패 |
+
+## 10. `/api/collections/targets`
+
+수집 대상 목록을 조회하거나 생성한다.
+
+### `GET /api/collections/targets`
+
+인증된 사용자가 호출할 수 있다.
+
+```json
+{
+  "items": [
+    {
+      "source": "스마트공장",
+      "name": "스마트공장",
+      "list_url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbanc",
+      "max_pages": 20,
+      "enabled": true,
+      "memo": "스마트공장 사업공고 수집"
+    }
+  ]
+}
+```
+
+### `POST /api/collections/targets`
+
+관리자만 호출할 수 있다. `source`는 서버에서 `name`을 기반으로 생성한다.
+
+```json
+{
+  "name": "NIPA 사업공고",
+  "list_url": "https://www.nipa.kr/home/2-2",
+  "max_pages": 20,
+  "enabled": true,
+  "memo": "NIPA 알림마당 사업공고 수집"
+}
+```
+
+### 오류
+
+| 상태 | 조건 |
+| --- | --- |
+| `400` | 대상 이름, URL, 최대 페이지 수가 유효하지 않음 |
+| `401` | 인증 토큰 없음 또는 유효하지 않음 |
+| `403` | 관리자 역할이 아님 |
+
+## 11. `GET /api/collections/runs`
+
+최근 수집 로그를 조회한다. 관리자만 호출할 수 있다.
+
+### Query
 
 | 이름 | 타입 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `source` | string | 아니오 | 수집 대상 사이트 코드. 기본값은 `SMART_FACTORY` |
+| `source` | string | 아니오 | 출처 이름. 없으면 기본값 `스마트공장` |
 
-### 처리 흐름
+### Response
 
-```mermaid
-sequenceDiagram
-    participant Caller as Vercel Cron 또는 관리자
-    participant API as POST /api/collections/run
-    participant Collector as 수집 실행 함수
-    participant Source as 스마트공장사업관리시스템
-    participant DB as Supabase Postgres
-
-    Caller->>API: 수집 실행 요청
-    API->>API: 비밀키 검사
-    API->>Collector: 수집 실행
-    Collector->>DB: 수집 실행 이력 생성
-    Collector->>Source: 사업공고 목록 요청
-    Source-->>Collector: 목록 HTML
-    Collector->>Collector: HTML 파싱
-    Collector->>Collector: 상태 정규화
-    Collector->>DB: 신규 저장 또는 기존 공고 갱신
-    Collector->>DB: 수집 실행 이력 완료 처리
-    API-->>Caller: 200 OK
+```json
+{
+  "items": [
+    {
+      "id": "uuid",
+      "source": "스마트공장",
+      "started_at": "2026-06-25T09:00:00+09:00",
+      "finished_at": "2026-06-25T09:00:10+09:00",
+      "status": "SUCCESS",
+      "found_count": 55,
+      "new_count": 2,
+      "status_changed_count": 1,
+      "error_message": null
+    }
+  ]
+}
 ```
 
-### 수집 내부 판단
+## 12. `POST /api/collections/run`
 
-```mermaid
-flowchart TD
-    A["공고 목록 추출"] --> B{표준 상태로 매핑 가능?}
-    B -->|"아니오"| C["수집 오류 기록"]
-    B -->|"예"| D["OPEN / UPCOMING / CLOSED 정규화"]
-    D --> E{같은 detail_url이 있는가?}
-    E -->|"없음"| F["신규 공고 저장"]
-    F --> G["first_seen_at 설정"]
-    F --> H["last_seen_at 설정"]
-    E -->|"있음"| I["기존 공고 갱신"]
-    I --> J["last_seen_at 갱신"]
-    J --> K{normalized_status 변경?}
-    K -->|"예"| L["normalized_status 갱신"]
-    L --> M["status_changed_at 갱신"]
-    K -->|"아니오"| N["상태 변경 없음"]
+전체 또는 대상별 수집을 실행한다.
+
+### 권한
+
+- `Authorization: Bearer <admin access token>`
+- 또는 `Authorization: Bearer <COLLECTION_SECRET>`
+
+### Request
+
+요청 본문이 비어 있거나 `source`가 없으면 활성화된 모든 수집 대상을 실행한다.
+
+```json
+{}
+```
+
+`source`가 있으면 해당 수집 대상만 실행한다.
+
+```json
+{
+  "source": "NIPA"
+}
 ```
 
 ### Response
 
-```mermaid
-classDiagram
-    class CollectionRunResponse {
-        CollectionRun collection_run
-    }
+전체 수집 실행 응답:
 
-    class CollectionRun {
-        string id
-        string source
-        string started_at
-        string finished_at
-        string status
-        int found_count
-        int new_count
-        int status_changed_count
-        string error_message
+```json
+{
+  "collection_runs": [
+    {
+      "id": "uuid",
+      "source": "NIPA",
+      "started_at": "2026-06-25T09:00:00+09:00",
+      "finished_at": "2026-06-25T09:00:10+09:00",
+      "status": "SUCCESS",
+      "found_count": 10,
+      "new_count": 1,
+      "status_changed_count": 0,
+      "error_message": null
     }
-
-    CollectionRunResponse --> CollectionRun
+  ]
+}
 ```
 
-### 예시 응답
+대상별 실행 응답:
 
 ```json
 {
   "collection_run": {
     "id": "uuid",
-    "source": "SMART_FACTORY",
+    "source": "NIPA",
     "started_at": "2026-06-25T09:00:00+09:00",
     "finished_at": "2026-06-25T09:00:10+09:00",
     "status": "SUCCESS",
-    "found_count": 55,
-    "new_count": 2,
-    "status_changed_count": 1,
+    "found_count": 10,
+    "new_count": 1,
+    "status_changed_count": 0,
     "error_message": null
-  }
+  },
+  "collection_runs": [
+    {
+      "id": "uuid",
+      "source": "NIPA",
+      "started_at": "2026-06-25T09:00:00+09:00",
+      "finished_at": "2026-06-25T09:00:10+09:00",
+      "status": "SUCCESS",
+      "found_count": 10,
+      "new_count": 1,
+      "status_changed_count": 0,
+      "error_message": null
+    }
+  ]
 }
 ```
 
-## 9. 상태 값
+### 오류
 
-```mermaid
-stateDiagram-v2
-    [*] --> UPCOMING: 접수예정
-    UPCOMING --> OPEN: 접수 시작
-    OPEN --> CLOSED: 접수 마감
-    CLOSED --> [*]
-```
-
-| 값 | 의미 |
+| 상태 | 조건 |
 | --- | --- |
-| `OPEN` | 접수중 |
-| `UPCOMING` | 접수예정 |
-| `CLOSED` | 마감 |
-
-## 10. 오류 응답
-
-```mermaid
-flowchart TD
-    A["API 요청"] --> B{오류 유형}
-    B -->|"비밀키 없음 또는 불일치"| C["401 Unauthorized"]
-    B -->|"지원하지 않는 상태 필터"| D["400 Bad Request"]
-    B -->|"수집 실패"| E["500 Internal Server Error"]
-    B -->|"정상"| F["200 OK"]
-```
-
-| Status | 발생 조건 | 응답 예시 |
-| --- | --- | --- |
-| `400` | `status`가 `OPEN`, `UPCOMING`, `CLOSED`가 아닌 경우 | `{ "message": "Invalid status" }` |
-| `401` | 수집 실행 API의 비밀키가 없거나 일치하지 않는 경우 | `{ "message": "Unauthorized" }` |
-| `500` | 수집 실행 중 목록 요청, 파싱, 저장에 실패한 경우 | `{ "message": "Collection failed" }` |
-
-## 11. 제외 API
-
-```mermaid
-flowchart TD
-    A["MVP 제외 API"] --> B["로그인 / 로그아웃"]
-    A --> C["사용자와 역할 관리"]
-    A --> D["공고 직접 생성 / 수정 / 삭제"]
-    A --> E["알림 발송"]
-    A --> F["첨부파일 다운로드와 분석"]
-    A --> G["관심 키워드 개인화"]
-```
+| `401` | 인증 토큰 없음 또는 유효하지 않음 |
+| `403` | 관리자 역할이 아님 |
+| `500` | 수집 실행 중 처리되지 않은 오류 |

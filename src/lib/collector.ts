@@ -7,6 +7,11 @@ export type MergeResult = {
   statusChangedCount: number;
 };
 
+export type CloseExpiredResult = {
+  closedRecords: AnnouncementRecord[];
+  statusChangedCount: number;
+};
+
 export function mergeAnnouncements(
   existingRecords: AnnouncementRecord[],
   parsedAnnouncements: ParsedAnnouncement[],
@@ -22,7 +27,6 @@ export function mergeAnnouncements(
     if (!existing) {
       newRecords.push({
         ...announcement,
-        support_amount_text: announcement.support_amount_text ?? null,
         first_seen_at: now,
         last_seen_at: now,
         status_changed_at: null
@@ -43,7 +47,6 @@ export function mergeAnnouncements(
       normalized_status: announcement.normalized_status,
       application_start_date: announcement.application_start_date,
       application_end_date: announcement.application_end_date,
-      support_amount_text: announcement.support_amount_text ?? existing.support_amount_text,
       last_seen_at: now,
       status_changed_at: statusChanged ? now : existing.status_changed_at,
       updated_at: now
@@ -55,5 +58,31 @@ export function mergeAnnouncements(
     updatedRecords,
     newCount: newRecords.length,
     statusChangedCount
+  };
+}
+
+export function closeExpiredAnnouncements(
+  records: AnnouncementRecord[],
+  today: string,
+  now: string
+): CloseExpiredResult {
+  const closedRecords = records
+    .filter(
+      (record) =>
+        record.normalized_status === "OPEN" &&
+        record.application_end_date !== null &&
+        record.application_end_date < today
+    )
+    .map((record) => ({
+      ...record,
+      raw_status: "접수마감",
+      normalized_status: "CLOSED" as const,
+      status_changed_at: now,
+      updated_at: now
+    }));
+
+  return {
+    closedRecords,
+    statusChangedCount: closedRecords.length
   };
 }

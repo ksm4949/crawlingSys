@@ -1,4 +1,4 @@
-export const DEFAULT_SOURCE = "SMART_FACTORY";
+export const DEFAULT_SOURCE = "스마트공장";
 
 export type NormalizedStatus = "OPEN" | "UPCOMING" | "CLOSED";
 export type CollectionRunStatus = "SUCCESS" | "FAILED";
@@ -13,7 +13,6 @@ export type AnnouncementRecord = {
   application_start_date: string | null;
   application_end_date: string | null;
   detail_url: string;
-  support_amount_text: string | null;
   first_seen_at: string;
   last_seen_at: string;
   status_changed_at: string | null;
@@ -22,6 +21,11 @@ export type AnnouncementRecord = {
 };
 
 export type NewAnnouncementRecord = Omit<AnnouncementRecord, "id" | "created_at" | "updated_at">;
+
+export type FavoriteAnnouncement = {
+  readonly announcement_id: string;
+  readonly memo: string;
+};
 
 export type ParsedAnnouncement = {
   source: string;
@@ -32,7 +36,6 @@ export type ParsedAnnouncement = {
   application_start_date: string | null;
   application_end_date: string | null;
   detail_url: string;
-  support_amount_text?: string | null;
 };
 
 export type CollectionRun = {
@@ -47,8 +50,19 @@ export type CollectionRun = {
   error_message: string | null;
 };
 
+export type CollectionTarget = {
+  readonly source: string;
+  readonly name: string;
+  readonly list_url: string;
+  readonly max_pages: number;
+  readonly enabled: boolean;
+  readonly memo: string;
+};
+
+export type NewCollectionTarget = Omit<CollectionTarget, "source">;
+
 export type AnnouncementQuery = {
   keyword: string;
   status: NormalizedStatus | null;
-  source: string;
+  source: string | null;
 };

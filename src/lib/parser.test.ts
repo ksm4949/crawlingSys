@@ -26,7 +26,7 @@ describe("parseSmartFactoryAnnouncements", () => {
 
     expect(items).toEqual([
       {
-        source: "SMART_FACTORY",
+        source: "스마트공장",
         title: "스마트공장 보급확산 사업 참여기업 모집",
         organization: "스마트공장사업관리",
         raw_status: "접수중",
@@ -55,7 +55,7 @@ describe("parseSmartFactoryNewsResponse", () => {
 
     expect(items).toEqual([
       {
-        source: "SMART_FACTORY",
+        source: "스마트공장",
         title: "[공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차",
         organization: "충남형 스마트공장 구축 지원사업",
         raw_status: "접수중",
@@ -90,7 +90,7 @@ describe("parseSmartFactoryListResponse", () => {
 
     expect(items).toEqual([
       {
-        source: "SMART_FACTORY",
+        source: "스마트공장",
         title: "[대구] AI솔루션 실증 지원(단일 실증)",
         organization: "지역특화 제조데이터 활성화",
         raw_status: "접수중",
@@ -183,7 +183,7 @@ describe("parseSmartFactoryRenderedAnnouncements", () => {
 
     expect(items).toEqual([
       {
-        source: "SMART_FACTORY",
+        source: "스마트공장",
         title: "[대구] AI솔루션 실증 지원(단일 실증)",
         organization: "지역특화 제조데이터 활성화",
         raw_status: "접수중",

@@ -1,0 +1,1025 @@
+{
+  "capturedAt": "2026-07-01T07:56:08.824Z",
+  "baseUrl": "http://127.0.0.1:3000/",
+  "rubricScope": "responsive-access: 390/768/1440 section reachability, viewport-height/overflow locks, table width behavior",
+  "results": [
+    {
+      "name": "mobile-390",
+      "viewport": {
+        "name": "mobile-390",
+        "width": 390,
+        "height": 844
+      },
+      "startedAt": "2026-07-01T07:56:01.609Z",
+      "endedAt": "2026-07-01T07:56:03.951Z",
+      "status": 200,
+      "screenshots": {
+        "current": "mobile-390-current.png",
+        "afterWheel": "mobile-390-after-wheel.png",
+        "tableScrollRight": "mobile-390-table-scroll-right.png"
+      },
+      "before": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "url": "http://127.0.0.1:3000/",
+        "httpBodyText": "키워드 검색\n\n접수중 과제\n\n0\n\n현재 신청 가능\n\n접수예정 과제\n\n0\n\n오픈 대기\n\n마감임박 과제\n\n0\n\nD-3 이하\n\n이번주 신규 공고\n\n0\n\n최근 수집 기준\n\n지원금 확인\n\n0\n\n본문 추출 성공\n\n전체 공고\n\n0\n\n현재 검색 결과\n\n검색 필터\n\n접수상태\n\n전체\n접수중\n접수예정\n마감\n\n수집 정보\n\n최근 수집\n\n-\n\n수집 결과\n\n발견 0건 · 신규 0건\n",
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden",
+        "documentScroll": {
+          "scrollTop": 0,
+          "scrollHeight": 844,
+          "clientHeight": 844
+        },
+        "labels": [
+          {
+            "label": "접수중 과제",
+            "tag": "P",
+            "text": "접수중 과제",
+            "rect": {
+              "x": 77,
+              "y": 89,
+              "width": 74,
+              "height": 20,
+              "bottom": 109
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "검색 필터",
+            "tag": "DIV",
+            "text": "검색 필터",
+            "rect": {
+              "x": 25,
+              "y": 694,
+              "width": 340,
+              "height": 24,
+              "bottom": 718
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "사업공고 목록",
+            "tag": "P",
+            "text": "사업공고 목록 총 0건",
+            "rect": {
+              "x": 29,
+              "y": 770,
+              "width": 145,
+              "height": 24,
+              "bottom": 794
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "마감 임박 TOP 3",
+            "tag": "P",
+            "text": "마감 임박 TOP 3",
+            "rect": {
+              "x": 25,
+              "y": 812,
+              "width": 340,
+              "height": 24,
+              "bottom": 836
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "지역별 공고 현황",
+            "tag": "P",
+            "text": "지역별 공고 현황",
+            "rect": {
+              "x": 25,
+              "y": 903,
+              "width": 340,
+              "height": 24,
+              "bottom": 927
+            },
+            "intersectsViewport": false,
+            "fullyWithinViewport": false
+          },
+          {
+            "label": "관심 키워드",
+            "tag": "BUTTON",
+            "text": "관심 키워드",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "bottom": 0
+            },
+            "intersectsViewport": false,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "표시 개수",
+            "tag": "P",
+            "text": "표시 개수",
+            "rect": {
+              "x": 82,
+              "y": 827,
+              "width": 61,
+              "height": 20,
+              "bottom": 847
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": false
+          }
+        ],
+        "scrollables": [
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 110,
+              "width": 74,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 83,
+            "clientWidth": 83,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 211,
+              "width": 83,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 83,
+            "clientWidth": 83,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 312,
+              "width": 83,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 100,
+            "clientWidth": 100,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 412,
+              "width": 100,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 513,
+              "width": 74,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 614,
+              "width": 74,
+              "height": 22
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 mui-1kgzy8",
+            "text": "검색 필터접수상태전체접수중접수예정마감수집 정보최근 수집-수집 결과발견 0건 · 신규 0건",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "scrollWidth": 364,
+            "clientWidth": 364,
+            "scrollHeight": 422,
+            "clientHeight": 57,
+            "rect": {
+              "x": 12,
+              "y": 681,
+              "width": 366,
+              "height": 59
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 mui-o5spg0",
+            "text": "사업공고 목록 총 0건10개씩 보기​상태공고명지역분야지원금접수 기간D-Day표시 개수100-0 / 0",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "scrollWidth": 364,
+            "clientWidth": 364,
+            "scrollHeight": 111,
+            "clientHeight": 33,
+            "rect": {
+              "x": 12,
+              "y": 752,
+              "width": 366,
+              "height": 35
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiTableContainer-root mui-phbsig-MuiTableContainer-root",
+            "text": "상태공고명지역분야지원금접수 기간D-Day",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "scrollWidth": 900,
+            "clientWidth": 364,
+            "scrollHeight": 89,
+            "clientHeight": 0,
+            "rect": {
+              "x": 13,
+              "y": 811,
+              "width": 364,
+              "height": 0
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-10nsatm-MuiStack-root",
+            "text": "마감 임박 TOP 3마감 임박 공고가 없습니다.지역별 공고 현황표시할 지역 정보가 없습니다.관심 키워드매칭된 키워드가 없습니다.",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "scrollWidth": 366,
+            "clientWidth": 366,
+            "scrollHeight": 208,
+            "clientHeight": 33,
+            "rect": {
+              "x": 12,
+              "y": 799,
+              "width": 366,
+              "height": 33
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 mui-1aytsa",
+            "text": "지역별 공고 현황표시할 지역 정보가 없습니다.",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "scrollWidth": 364,
+            "clientWidth": 364,
+            "scrollHeight": 58,
+            "clientHeight": 24,
+            "rect": {
+              "x": 12,
+              "y": 890,
+              "width": 366,
+              "height": 26
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-v6sa0x-MuiStack-root",
+            "text": "표시할 지역 정보가 없습니다.",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "scrollWidth": 340,
+            "clientWidth": 340,
+            "scrollHeight": 20,
+            "clientHeight": 0,
+            "rect": {
+              "x": 25,
+              "y": 937,
+              "width": 340,
+              "height": 0
+            }
+          }
+        ]
+      },
+      "afterWheel": {
+        "scrollTop": 0,
+        "scrollHeight": 844,
+        "clientHeight": 844
+      },
+      "wheelMovedDocument": false,
+      "tableScroll": {
+        "before": {
+          "left": 0,
+          "width": 364,
+          "scrollWidth": 900
+        },
+        "after": {
+          "left": 536,
+          "width": 364,
+          "scrollWidth": 900
+        },
+        "canHorizontalScroll": true
+      },
+      "bottomReach": {
+        "labelRectAfterAttempts": {
+          "y": 0,
+          "bottom": 0,
+          "height": 0
+        },
+        "visibleAfterAttempts": false,
+        "scrollParents": []
+      },
+      "consoleMessages": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "error",
+          "text": "WebSocket connection to 'ws://127.0.0.1:3000/_next/webpack-hmr?id=ZSMB5u_IeWJDQUK6F4daL' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+        },
+        {
+          "type": "error",
+          "text": "WebSocket connection to 'ws://127.0.0.1:3000/_next/webpack-hmr?id=ZSMB5u_IeWJDQUK6F4daL' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+        }
+      ]
+    },
+    {
+      "name": "tablet-768",
+      "viewport": {
+        "name": "tablet-768",
+        "width": 768,
+        "height": 1024
+      },
+      "startedAt": "2026-07-01T07:56:04.095Z",
+      "endedAt": "2026-07-01T07:56:06.407Z",
+      "status": 200,
+      "screenshots": {
+        "current": "tablet-768-current.png",
+        "afterWheel": "tablet-768-after-wheel.png",
+        "tableScrollRight": "tablet-768-table-scroll-right.png"
+      },
+      "before": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "url": "http://127.0.0.1:3000/",
+        "httpBodyText": "키워드 검색\n새로고침\n수동 크롤링\n\n접수중 과제\n\n0\n\n현재 신청 가능\n\n접수예정 과제\n\n0\n\n오픈 대기\n\n마감임박 과제\n\n0\n\nD-3 이하\n\n이번주 신규 공고\n\n0\n\n최근 수집 기준\n\n지원금 확인\n\n0\n\n본문 추출 성공\n\n전체 공고\n\n0\n\n현재 검색 결과\n\n검색 필터\n\n접수상태\n\n전체\n접수중\n접수예정\n마감\n\n수집 정보\n\n최근 수집\n\n-\n\n수집 결과\n\n발견",
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden",
+        "documentScroll": {
+          "scrollTop": 0,
+          "scrollHeight": 1024,
+          "clientHeight": 1024
+        },
+        "labels": [
+          {
+            "label": "접수중 과제",
+            "tag": "P",
+            "text": "접수중 과제",
+            "rect": {
+              "x": 77,
+              "y": 89,
+              "width": 74,
+              "height": 20,
+              "bottom": 109
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "검색 필터",
+            "tag": "DIV",
+            "text": "검색 필터",
+            "rect": {
+              "x": 25,
+              "y": 391,
+              "width": 718,
+              "height": 24,
+              "bottom": 415
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "사업공고 목록",
+            "tag": "P",
+            "text": "사업공고 목록 총 0건",
+            "rect": {
+              "x": 29,
+              "y": 628,
+              "width": 145,
+              "height": 24,
+              "bottom": 652
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "마감 임박 TOP 3",
+            "tag": "P",
+            "text": "마감 임박 TOP 3",
+            "rect": {
+              "x": 25,
+              "y": 831,
+              "width": 718,
+              "height": 24,
+              "bottom": 855
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "지역별 공고 현황",
+            "tag": "P",
+            "text": "지역별 공고 현황",
+            "rect": {
+              "x": 25,
+              "y": 922,
+              "width": 718,
+              "height": 24,
+              "bottom": 946
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "관심 키워드",
+            "tag": "BUTTON",
+            "text": "관심 키워드",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "bottom": 0
+            },
+            "intersectsViewport": false,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "표시 개수",
+            "tag": "P",
+            "text": "표시 개수",
+            "rect": {
+              "x": 460,
+              "y": 769,
+              "width": 61,
+              "height": 20,
+              "bottom": 789
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          }
+        ],
+        "scrollables": [
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 110,
+              "width": 74,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 83,
+            "clientWidth": 83,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 455,
+              "y": 110,
+              "width": 83,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 83,
+            "clientWidth": 83,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 211,
+              "width": 83,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 100,
+            "clientWidth": 100,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 455,
+              "y": 211,
+              "width": 100,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 77,
+              "y": 312,
+              "width": 74,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 455,
+              "y": 312,
+              "width": 74,
+              "height": 22
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 mui-1kgzy8",
+            "text": "검색 필터접수상태전체접수중접수예정마감수집 정보최근 수집-수집 결과발견 0건 · 신규 0건",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "scrollWidth": 742,
+            "clientWidth": 742,
+            "scrollHeight": 422,
+            "clientHeight": 218,
+            "rect": {
+              "x": 12,
+              "y": 378,
+              "width": 744,
+              "height": 220
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiTableContainer-root mui-phbsig-MuiTableContainer-root",
+            "text": "상태공고명지역분야지원금접수 기간D-Day",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "scrollWidth": 900,
+            "clientWidth": 742,
+            "scrollHeight": 89,
+            "clientHeight": 83,
+            "rect": {
+              "x": 13,
+              "y": 670,
+              "width": 742,
+              "height": 83
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-10nsatm-MuiStack-root",
+            "text": "마감 임박 TOP 3마감 임박 공고가 없습니다.지역별 공고 현황표시할 지역 정보가 없습니다.관심 키워드매칭된 키워드가 없습니다.",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "scrollWidth": 744,
+            "clientWidth": 744,
+            "scrollHeight": 208,
+            "clientHeight": 194,
+            "rect": {
+              "x": 12,
+              "y": 818,
+              "width": 744,
+              "height": 194
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 mui-1aytsa",
+            "text": "지역별 공고 현황표시할 지역 정보가 없습니다.",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "scrollWidth": 742,
+            "clientWidth": 742,
+            "scrollHeight": 58,
+            "clientHeight": 24,
+            "rect": {
+              "x": 12,
+              "y": 909,
+              "width": 744,
+              "height": 26
+            }
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-v6sa0x-MuiStack-root",
+            "text": "표시할 지역 정보가 없습니다.",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "scrollHeight": 20,
+            "clientHeight": 0,
+            "rect": {
+              "x": 25,
+              "y": 956,
+              "width": 718,
+              "height": 0
+            }
+          }
+        ]
+      },
+      "afterWheel": {
+        "scrollTop": 0,
+        "scrollHeight": 1024,
+        "clientHeight": 1024
+      },
+      "wheelMovedDocument": false,
+      "tableScroll": {
+        "before": {
+          "left": 0,
+          "width": 742,
+          "scrollWidth": 900
+        },
+        "after": {
+          "left": 158,
+          "width": 742,
+          "scrollWidth": 900
+        },
+        "canHorizontalScroll": true
+      },
+      "bottomReach": {
+        "labelRectAfterAttempts": {
+          "y": 0,
+          "bottom": 0,
+          "height": 0
+        },
+        "visibleAfterAttempts": false,
+        "scrollParents": []
+      },
+      "consoleMessages": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "error",
+          "text": "WebSocket connection to 'ws://127.0.0.1:3000/_next/webpack-hmr?id=_Dwsr0G61Xu7CVMVv6fx0' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+        },
+        {
+          "type": "error",
+          "text": "WebSocket connection to 'ws://127.0.0.1:3000/_next/webpack-hmr?id=_Dwsr0G61Xu7CVMVv6fx0' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+        }
+      ]
+    },
+    {
+      "name": "desktop-1440",
+      "viewport": {
+        "name": "desktop-1440",
+        "width": 1440,
+        "height": 900
+      },
+      "startedAt": "2026-07-01T07:56:06.516Z",
+      "endedAt": "2026-07-01T07:56:08.742Z",
+      "status": 200,
+      "screenshots": {
+        "current": "desktop-1440-current.png",
+        "afterWheel": "desktop-1440-after-wheel.png",
+        "tableScrollRight": "desktop-1440-table-scroll-right.png"
+      },
+      "before": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "url": "http://127.0.0.1:3000/",
+        "httpBodyText": "F\n\nGovBiz Finder\n\n국책과제·R&D 통합 검색 플랫폼\n\n대시보드\n사업공고 검색\n관심 키워드\n알림 센터\n분석 리포트\n수집 이력\n관리자 페이지\n기관 관리\n시스템 설정\n키워드 검색\n새로고침\n수동 크롤링\n\n접수중 과제\n\n0\n\n현재 신청 가능\n\n접수예정 과제\n\n0\n\n오픈 대기\n\n마감임박 과제\n\n0\n\nD-3 이하\n\n이번주 신규 공고\n\n0\n\n최근 수집 기준",
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden",
+        "documentScroll": {
+          "scrollTop": 0,
+          "scrollHeight": 900,
+          "clientHeight": 900
+        },
+        "labels": [
+          {
+            "label": "접수중 과제",
+            "tag": "P",
+            "text": "접수중 과제",
+            "rect": {
+              "x": 317,
+              "y": 93,
+              "width": 74,
+              "height": 20,
+              "bottom": 113
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "검색 필터",
+            "tag": "DIV",
+            "text": "검색 필터",
+            "rect": {
+              "x": 265,
+              "y": 194,
+              "width": 194,
+              "height": 24,
+              "bottom": 218
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "사업공고 목록",
+            "tag": "P",
+            "text": "사업공고 목록 총 0건",
+            "rect": {
+              "x": 501,
+              "y": 199,
+              "width": 145,
+              "height": 24,
+              "bottom": 223
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "마감 임박 TOP 3",
+            "tag": "P",
+            "text": "마감 임박 TOP 3",
+            "rect": {
+              "x": 265,
+              "y": 633,
+              "width": 194,
+              "height": 24,
+              "bottom": 657
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "지역별 공고 현황",
+            "tag": "P",
+            "text": "지역별 공고 현황",
+            "rect": {
+              "x": 265,
+              "y": 724,
+              "width": 194,
+              "height": 24,
+              "bottom": 748
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "관심 키워드",
+            "tag": "BUTTON",
+            "text": "관심 키워드",
+            "rect": {
+              "x": 16,
+              "y": 225,
+              "width": 204,
+              "height": 45,
+              "bottom": 270
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          },
+          {
+            "label": "표시 개수",
+            "tag": "P",
+            "text": "표시 개수",
+            "rect": {
+              "x": 1128,
+              "y": 571,
+              "width": 61,
+              "height": 20,
+              "bottom": 591
+            },
+            "intersectsViewport": true,
+            "fullyWithinViewport": true
+          }
+        ],
+        "scrollables": [
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 317,
+              "y": 114,
+              "width": 74,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 83,
+            "clientWidth": 83,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 514,
+              "y": 114,
+              "width": 83,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 83,
+            "clientWidth": 83,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 712,
+              "y": 114,
+              "width": 83,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 100,
+            "clientWidth": 100,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 909,
+              "y": 114,
+              "width": 100,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 1106,
+              "y": 114,
+              "width": 74,
+              "height": 22
+            }
+          },
+          {
+            "tag": "P",
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "scrollWidth": 74,
+            "clientWidth": 74,
+            "scrollHeight": 25,
+            "clientHeight": 22,
+            "rect": {
+              "x": 1304,
+              "y": 114,
+              "width": 74,
+              "height": 22
+            }
+          }
+        ]
+      },
+      "afterWheel": {
+        "scrollTop": 0,
+        "scrollHeight": 900,
+        "clientHeight": 900
+      },
+      "wheelMovedDocument": false,
+      "tableScroll": {
+        "before": {
+          "left": 0,
+          "width": 938,
+          "scrollWidth": 938
+        },
+        "after": {
+          "left": 0,
+          "width": 938,
+          "scrollWidth": 938
+        },
+        "canHorizontalScroll": false
+      },
+      "bottomReach": {
+        "labelRectAfterAttempts": {
+          "y": 225,
+          "bottom": 270,
+          "height": 45
+        },
+        "visibleAfterAttempts": true,
+        "scrollParents": []
+      },
+      "consoleMessages": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "error",
+          "text": "WebSocket connection to 'ws://127.0.0.1:3000/_next/webpack-hmr?id=ZpfnuDrG9jk4e-n_r0xX4' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+        },
+        {
+          "type": "error",
+          "text": "WebSocket connection to 'ws://127.0.0.1:3000/_next/webpack-hmr?id=ZpfnuDrG9jk4e-n_r0xX4' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+        }
+      ]
+    }
+  ]
+}

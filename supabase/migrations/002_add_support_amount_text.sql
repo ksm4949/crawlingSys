@@ -1,2 +1,2 @@
 alter table announcements
-  add column if not exists support_amount_text text;
+  drop column if exists support_amount_text;

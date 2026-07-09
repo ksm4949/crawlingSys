@@ -1,0 +1,913 @@
+{
+  "outDir": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\cjk-visual\\fresh-20260701075546",
+  "url": "http://localhost:3000/",
+  "captures": [
+    {
+      "name": "mobile-390-home",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\cjk-visual\\fresh-20260701075546\\mobile-390-home.png"
+    },
+    {
+      "name": "mobile-390-after-wheel",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\cjk-visual\\fresh-20260701075546\\mobile-390-after-wheel.png"
+    },
+    {
+      "name": "tablet-768-home",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "screenshot": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\cjk-visual\\fresh-20260701075546\\tablet-768-home.png"
+    },
+    {
+      "name": "desktop-1440-home",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\cjk-visual\\fresh-20260701075546\\desktop-1440-home.png"
+    }
+  ],
+  "states": [
+    {
+      "name": "mobile-390-home",
+      "before": {
+        "scrollY": 0,
+        "docH": 844,
+        "bodyH": 844,
+        "innerH": 844
+      },
+      "after": {
+        "scroll": {
+          "scrollY": 0,
+          "docH": 844,
+          "bodyH": 844,
+          "innerH": 844
+        },
+        "title": "사업공고 모니터링",
+        "visibleTextSample": "키워드 검색 접수중 과제 47 현재 신청 가능 접수예정 과제 3 오픈 대기 마감임박 과제 13 D-3 이하 이번주 신규 공고 0 최근 수집 기준 지원금 확인 0 본문 추출 성공 전체 공고 59 현재 검색 결과 검색 필터 접수상태 전체 접수중 접수예정 마감 수집 정보 최근 수집 2026. 7. 1. 오후 2:06 수집 결과 발견 36건 · 신규 0건 사업공고 목록 총 59건 10개씩 보기 ​ 상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-26 마감 마감 2026년 대구지역 스마트공장 구축(기초단계)지원 사업 대구 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-06-15 ~ 2026-06-26 마감 마감 [KG ICT] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고 전국 (상생형AX) KG ICT 첨부 확인 필요 2026-06-18 ~ 2026-06-30 마감 마감 2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(기초) 공고 강원 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-05-22 ~ 2026-06-30 마감 마감 2026년도 전남 지역특화형(식품, 바이오분야) 스마트공장 구축사업(고도화) 공고 전남 스마트공장 구축 및 고도화 사업(고도화1) 첨부 확인 필요 2026-05-22 ~ 2026-06-30 마감 마감 [한화모멘텀] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고 전국 (상생형AX) 한화모멘텀 첨부 확인 필요 2026-06-24 ~ 2026-06-30 마감 마감 2026년 경북 지역특화형 스마트공장 보급∙확산사업 재공고 경북 스마트공장 구축 및 고도화 사업(고도화1) 첨부 확인 필요 2026-05-13 ~ 2026-06-30 마감 마감 2026년도 강원 지역특화형(바이오헬스·식품) ",
+        "clipped": [
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "47",
+            "rect": {
+              "x": 77,
+              "y": 110,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "3",
+            "rect": {
+              "x": 77,
+              "y": 211,
+              "w": 83,
+              "h": 22
+            },
+            "scrollW": 83,
+            "clientW": 83,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "13",
+            "rect": {
+              "x": 77,
+              "y": 312,
+              "w": 83,
+              "h": 22
+            },
+            "scrollW": 83,
+            "clientW": 83,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "rect": {
+              "x": 77,
+              "y": 412,
+              "w": 100,
+              "h": 22
+            },
+            "scrollW": 100,
+            "clientW": 100,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "rect": {
+              "x": 77,
+              "y": 513,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "59",
+            "rect": {
+              "x": 77,
+              "y": 614,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          }
+        ],
+        "tables": [
+          {
+            "rect": {
+              "x": 13,
+              "y": 811,
+              "w": 900,
+              "h": 699
+            },
+            "scrollW": 900,
+            "clientW": 900,
+            "text": "상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-26 마감 마감 2026년 대구지역 스마트공장 구축(기초단계)지원 사업 대구 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-"
+          }
+        ],
+        "scrollers": [
+          {
+            "tag": "DIV",
+            "className": "MuiTableContainer-root mui-phbsig-MuiTableContainer-root",
+            "text": "상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-2",
+            "rect": {
+              "x": 13,
+              "y": 811,
+              "w": 364,
+              "h": 0
+            },
+            "scrollW": 900,
+            "clientW": 364,
+            "scrollH": 699,
+            "clientH": 0,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-v6sa0x-MuiStack-root",
+            "text": "전국 26 경북 9 강원 4 대구 3 전북 3 충남 2 전남 2 충북 2",
+            "rect": {
+              "x": 25,
+              "y": 1043,
+              "w": 340,
+              "h": 0
+            },
+            "scrollW": 340,
+            "clientW": 340,
+            "scrollH": 282,
+            "clientH": 0,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-390-after-wheel",
+      "before": {
+        "scrollY": 0,
+        "docH": 844,
+        "bodyH": 844,
+        "innerH": 844
+      },
+      "after": {
+        "scroll": {
+          "scrollY": 0,
+          "docH": 844,
+          "bodyH": 844,
+          "innerH": 844
+        },
+        "title": "사업공고 모니터링",
+        "visibleTextSample": "키워드 검색 접수중 과제 47 현재 신청 가능 접수예정 과제 3 오픈 대기 마감임박 과제 13 D-3 이하 이번주 신규 공고 0 최근 수집 기준 지원금 확인 0 본문 추출 성공 전체 공고 59 현재 검색 결과 검색 필터 접수상태 전체 접수중 접수예정 마감 수집 정보 최근 수집 2026. 7. 1. 오후 2:06 수집 결과 발견 36건 · 신규 0건 사업공고 목록 총 59건 10개씩 보기 ​ 상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-26 마감 마감 2026년 대구지역 스마트공장 구축(기초단계)지원 사업 대구 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-06-15 ~ 2026-06-26 마감 마감 [KG ICT] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고 전국 (상생형AX) KG ICT 첨부 확인 필요 2026-06-18 ~ 2026-06-30 마감 마감 2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(기초) 공고 강원 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-05-22 ~ 2026-06-30 마감 마감 2026년도 전남 지역특화형(식품, 바이오분야) 스마트공장 구축사업(고도화) 공고 전남 스마트공장 구축 및 고도화 사업(고도화1) 첨부 확인 필요 2026-05-22 ~ 2026-06-30 마감 마감 [한화모멘텀] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고 전국 (상생형AX) 한화모멘텀 첨부 확인 필요 2026-06-24 ~ 2026-06-30 마감 마감 2026년 경북 지역특화형 스마트공장 보급∙확산사업 재공고 경북 스마트공장 구축 및 고도화 사업(고도화1) 첨부 확인 필요 2026-05-13 ~ 2026-06-30 마감 마감 2026년도 강원 지역특화형(바이오헬스·식품) ",
+        "clipped": [
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "47",
+            "rect": {
+              "x": 77,
+              "y": 110,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "3",
+            "rect": {
+              "x": 77,
+              "y": 211,
+              "w": 83,
+              "h": 22
+            },
+            "scrollW": 83,
+            "clientW": 83,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "13",
+            "rect": {
+              "x": 77,
+              "y": 312,
+              "w": 83,
+              "h": 22
+            },
+            "scrollW": 83,
+            "clientW": 83,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "rect": {
+              "x": 77,
+              "y": 412,
+              "w": 100,
+              "h": 22
+            },
+            "scrollW": 100,
+            "clientW": 100,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "rect": {
+              "x": 77,
+              "y": 513,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "59",
+            "rect": {
+              "x": 77,
+              "y": 614,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          }
+        ],
+        "tables": [
+          {
+            "rect": {
+              "x": 13,
+              "y": 811,
+              "w": 900,
+              "h": 699
+            },
+            "scrollW": 900,
+            "clientW": 900,
+            "text": "상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-26 마감 마감 2026년 대구지역 스마트공장 구축(기초단계)지원 사업 대구 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-"
+          }
+        ],
+        "scrollers": [
+          {
+            "tag": "DIV",
+            "className": "MuiTableContainer-root mui-phbsig-MuiTableContainer-root",
+            "text": "상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-2",
+            "rect": {
+              "x": 13,
+              "y": 811,
+              "w": 364,
+              "h": 0
+            },
+            "scrollW": 900,
+            "clientW": 364,
+            "scrollH": 699,
+            "clientH": 0,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-v6sa0x-MuiStack-root",
+            "text": "전국 26 경북 9 강원 4 대구 3 전북 3 충남 2 전남 2 충북 2",
+            "rect": {
+              "x": 25,
+              "y": 1043,
+              "w": 340,
+              "h": 0
+            },
+            "scrollW": 340,
+            "clientW": 340,
+            "scrollH": 282,
+            "clientH": 0,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tablet-768-home",
+      "before": {
+        "scrollY": 0,
+        "docH": 1024,
+        "bodyH": 1024,
+        "innerH": 1024
+      },
+      "after": {
+        "scroll": {
+          "scrollY": 0,
+          "docH": 1024,
+          "bodyH": 1024,
+          "innerH": 1024
+        },
+        "title": "사업공고 모니터링",
+        "visibleTextSample": "키워드 검색 새로고침 수동 크롤링 접수중 과제 47 현재 신청 가능 접수예정 과제 3 오픈 대기 마감임박 과제 13 D-3 이하 이번주 신규 공고 0 최근 수집 기준 지원금 확인 0 본문 추출 성공 전체 공고 59 현재 검색 결과 검색 필터 접수상태 전체 접수중 접수예정 마감 수집 정보 최근 수집 2026. 7. 1. 오후 2:06 수집 결과 발견 36건 · 신규 0건 사업공고 목록 총 59건 10개씩 보기 ​ 상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-26 마감 마감 2026년 대구지역 스마트공장 구축(기초단계)지원 사업 대구 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-06-15 ~ 2026-06-26 마감 마감 [KG ICT] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고 전국 (상생형AX) KG ICT 첨부 확인 필요 2026-06-18 ~ 2026-06-30 마감 마감 2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(기초) 공고 강원 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-05-22 ~ 2026-06-30 마감 마감 2026년도 전남 지역특화형(식품, 바이오분야) 스마트공장 구축사업(고도화) 공고 전남 스마트공장 구축 및 고도화 사업(고도화1) 첨부 확인 필요 2026-05-22 ~ 2026-06-30 마감 마감 [한화모멘텀] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고 전국 (상생형AX) 한화모멘텀 첨부 확인 필요 2026-06-24 ~ 2026-06-30 마감 마감 2026년 경북 지역특화형 스마트공장 보급∙확산사업 재공고 경북 스마트공장 구축 및 고도화 사업(고도화1) 첨부 확인 필요 2026-05-13 ~ 2026-06-30 마감 마감 2026년도 강원 지역특화",
+        "clipped": [
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "47",
+            "rect": {
+              "x": 77,
+              "y": 110,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "3",
+            "rect": {
+              "x": 455,
+              "y": 110,
+              "w": 83,
+              "h": 22
+            },
+            "scrollW": 83,
+            "clientW": 83,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "13",
+            "rect": {
+              "x": 77,
+              "y": 211,
+              "w": 83,
+              "h": 22
+            },
+            "scrollW": 83,
+            "clientW": 83,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "rect": {
+              "x": 455,
+              "y": 211,
+              "w": 100,
+              "h": 22
+            },
+            "scrollW": 100,
+            "clientW": 100,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "rect": {
+              "x": 77,
+              "y": 312,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "59",
+            "rect": {
+              "x": 455,
+              "y": 312,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          }
+        ],
+        "tables": [
+          {
+            "rect": {
+              "x": 13,
+              "y": 670,
+              "w": 900,
+              "h": 699
+            },
+            "scrollW": 900,
+            "clientW": 900,
+            "text": "상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-26 마감 마감 2026년 대구지역 스마트공장 구축(기초단계)지원 사업 대구 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-"
+          }
+        ],
+        "scrollers": [
+          {
+            "tag": "DIV",
+            "className": "MuiTableContainer-root mui-phbsig-MuiTableContainer-root",
+            "text": "상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-2",
+            "rect": {
+              "x": 13,
+              "y": 670,
+              "w": 742,
+              "h": 83
+            },
+            "scrollW": 900,
+            "clientW": 742,
+            "scrollH": 699,
+            "clientH": 83,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-v6sa0x-MuiStack-root",
+            "text": "전국 26 경북 9 강원 4 대구 3 전북 3 충남 2 전남 2 충북 2",
+            "rect": {
+              "x": 25,
+              "y": 1062,
+              "w": 718,
+              "h": 0
+            },
+            "scrollW": 718,
+            "clientW": 718,
+            "scrollH": 282,
+            "clientH": 0,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-1440-home",
+      "before": {
+        "scrollY": 0,
+        "docH": 900,
+        "bodyH": 900,
+        "innerH": 900
+      },
+      "after": {
+        "scroll": {
+          "scrollY": 0,
+          "docH": 900,
+          "bodyH": 900,
+          "innerH": 900
+        },
+        "title": "사업공고 모니터링",
+        "visibleTextSample": "F GovBiz Finder 국책과제·R&D 통합 검색 플랫폼 대시보드 사업공고 검색 관심 키워드 알림 센터 분석 리포트 수집 이력 관리자 페이지 기관 관리 시스템 설정 키워드 검색 새로고침 수동 크롤링 접수중 과제 47 현재 신청 가능 접수예정 과제 3 오픈 대기 마감임박 과제 13 D-3 이하 이번주 신규 공고 0 최근 수집 기준 지원금 확인 0 본문 추출 성공 전체 공고 59 현재 검색 결과 검색 필터 접수상태 전체 접수중 접수예정 마감 수집 정보 최근 수집 2026. 7. 1. 오후 2:06 수집 결과 발견 36건 · 신규 0건 사업공고 목록 총 59건 10개씩 보기 ​ 상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-26 마감 마감 2026년 대구지역 스마트공장 구축(기초단계)지원 사업 대구 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-06-15 ~ 2026-06-26 마감 마감 [KG ICT] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고 전국 (상생형AX) KG ICT 첨부 확인 필요 2026-06-18 ~ 2026-06-30 마감 마감 2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(기초) 공고 강원 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-05-22 ~ 2026-06-30 마감 마감 2026년도 전남 지역특화형(식품, 바이오분야) 스마트공장 구축사업(고도화) 공고 전남 스마트공장 구축 및 고도화 사업(고도화1) 첨부 확인 필요 2026-05-22 ~ 2026-06-30 마감 마감 [한화모멘텀] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고 전국 (상생형AX) 한화모멘텀 첨부 확인 필요 2026-06-24 ~ 2026-06-30 마감 마감 2026년 경북 지역특화형 스마트",
+        "clipped": [
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "47",
+            "rect": {
+              "x": 317,
+              "y": 114,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "3",
+            "rect": {
+              "x": 514,
+              "y": 114,
+              "w": 83,
+              "h": 22
+            },
+            "scrollW": 83,
+            "clientW": 83,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "13",
+            "rect": {
+              "x": 712,
+              "y": 114,
+              "w": 83,
+              "h": 22
+            },
+            "scrollW": 83,
+            "clientW": 83,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "rect": {
+              "x": 909,
+              "y": 114,
+              "w": 100,
+              "h": 22
+            },
+            "scrollW": 100,
+            "clientW": 100,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "0",
+            "rect": {
+              "x": 1106,
+              "y": 114,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "P",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-body1 mui-7o8g6h-MuiTypography-root",
+            "text": "59",
+            "rect": {
+              "x": 1304,
+              "y": 114,
+              "w": 74,
+              "h": 22
+            },
+            "scrollW": 74,
+            "clientW": 74,
+            "scrollH": 25,
+            "clientH": 22,
+            "overflowX": false,
+            "overflowY": true,
+            "whiteSpace": "normal",
+            "textOverflow": "clip",
+            "overflow": "visible"
+          },
+          {
+            "tag": "A",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineHover mui-1vf0p2l-MuiTypography-root-MuiLink-root",
+            "text": "[LG CNS] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+            "rect": {
+              "x": 291,
+              "y": 598,
+              "w": 168,
+              "h": 18
+            },
+            "scrollW": 448,
+            "clientW": 168,
+            "scrollH": 18,
+            "clientH": 18,
+            "overflowX": true,
+            "overflowY": false,
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden"
+          },
+          {
+            "tag": "A",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineHover mui-1vf0p2l-MuiTypography-root-MuiLink-root",
+            "text": "[메가존] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+            "rect": {
+              "x": 291,
+              "y": 642,
+              "w": 168,
+              "h": 18
+            },
+            "scrollW": 441,
+            "clientW": 168,
+            "scrollH": 18,
+            "clientH": 18,
+            "overflowX": true,
+            "overflowY": false,
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden"
+          },
+          {
+            "tag": "A",
+            "role": null,
+            "className": "MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineHover mui-1vf0p2l-MuiTypography-root-MuiLink-root",
+            "text": "[현대자동차 그룹] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+            "rect": {
+              "x": 291,
+              "y": 686,
+              "w": 168,
+              "h": 18
+            },
+            "scrollW": 498,
+            "clientW": 168,
+            "scrollH": 18,
+            "clientH": 18,
+            "overflowX": true,
+            "overflowY": false,
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden"
+          }
+        ],
+        "tables": [
+          {
+            "rect": {
+              "x": 485,
+              "y": 240,
+              "w": 938,
+              "h": 668
+            },
+            "scrollW": 938,
+            "clientW": 938,
+            "text": "상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-26 마감 마감 2026년 대구지역 스마트공장 구축(기초단계)지원 사업 대구 스마트공장 구축 및 고도화 사업(신규구축) 첨부 확인 필요 2026-"
+          }
+        ],
+        "scrollers": [
+          {
+            "tag": "DIV",
+            "className": "MuiTableContainer-root mui-phbsig-MuiTableContainer-root",
+            "text": "상태 공고명 지역 분야 지원금 접수 기간 D-Day 마감 [공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차 충남 충남형 스마트공장 구축 지원사업 첨부 확인 필요 2026-05-15 ~ 2026-06-2",
+            "rect": {
+              "x": 485,
+              "y": 240,
+              "w": 938,
+              "h": 246
+            },
+            "scrollW": 938,
+            "clientW": 938,
+            "scrollH": 668,
+            "clientH": 246,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-v6sa0x-MuiStack-root",
+            "text": "전국 26 경북 9 강원 4 대구 3 전북 3 충남 2 전남 2 충북 2",
+            "rect": {
+              "x": 265,
+              "y": 795,
+              "w": 194,
+              "h": 0
+            },
+            "scrollW": 194,
+            "clientW": 194,
+            "scrollH": 282,
+            "clientH": 0,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          },
+          {
+            "tag": "DIV",
+            "className": "MuiStack-root mui-3mlwwn-MuiStack-root",
+            "text": "스마트공장 22 상생형 20 제조DX 19 AX 15 고도화 14 기초 10 지역특화 8 AI 5 동일수준 4 푸드테크 2",
+            "rect": {
+              "x": 265,
+              "y": 833,
+              "w": 194,
+              "h": 90
+            },
+            "scrollW": 194,
+            "clientW": 194,
+            "scrollH": 139,
+            "clientH": 90,
+            "overflow": "auto",
+            "overflowX": "auto",
+            "overflowY": "auto"
+          }
+        ]
+      }
+    }
+  ]
+}

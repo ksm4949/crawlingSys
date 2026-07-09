@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "teamId": "b84dbd61-0e4d-4b1c-8726-501b5fbf12ed",
+  "teamName": "ux-qa-rubric",
+  "sessionName": "ux-qa-rubric-team",
+  "sessionId": "team-0622e524",
+  "threadTitleConvention": "[ux-qa-rubric] <member name>",
+  "status": "active",
+  "createdAt": "2026-07-01T07:51:23.720Z",
+  "updatedAt": "2026-07-01T08:03:27.099Z",
+  "archivedAt": null,
+  "leader": {
+    "kind": "main-session",
+    "sessionId": "team-0622e524"
+  },
+  "communication": {
+    "memberLanguage": "english",
+    "replyToUserInUserLanguage": true
+  },
+  "worktree": {
+    "enabled": false,
+    "baseBranch": "main",
+    "root": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\worktrees"
+  },
+  "paths": {
+    "dir": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524",
+    "team": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\team.json",
+    "guide": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\guide.md",
+    "artifacts": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts"
+  },
+  "members": [
+    {
+      "id": "A",
+      "name": "responsive-access",
+      "focus": "Mobile/tablet scroll accessibility, viewport-height locks, overflow-hidden layout constraints, and table width behavior defined by docs/UX_QA_루브릭.md",
+      "lens": "area",
+      "deliverable": "Evidence-backed findings or fixes so 390px, 768px, and 1440px browser screenshots prove every dashboard section is reachable.",
+      "threadId": "019f1caa-052b-7f50-b779-173c7cbe975e",
+      "threadTitle": "[ux-qa-rubric] responsive-access",
+      "cwd": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys",
+      "worktree": {
+        "path": null,
+        "branch": null
+      },
+      "status": "reported"
+    },
+    {
+      "id": "B",
+      "name": "dashboard-flows",
+      "focus": "Search, status filter, pagination, detail-link, and API-to-screen consistency flows from docs/UX_QA_루브릭.md",
+      "lens": "area",
+      "deliverable": "Browser-driven proof that the documented dashboard user flows work against real data, with blockers and evidence paths.",
+      "threadId": "019f1caa-276e-7b20-a0a0-d5fa66ce1385",
+      "threadTitle": "[ux-qa-rubric] dashboard-flows",
+      "cwd": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys",
+      "worktree": {
+        "path": null,
+        "branch": null
+      },
+      "status": "reported"
+    },
+    {
+      "id": "C",
+      "name": "cjk-visual",
+      "focus": "Korean/CJK visual precision, clipping, wrapping, chips/buttons, and information density from docs/UX_QA_루브릭.md",
+      "lens": "perspective",
+      "deliverable": "Screenshot-backed CJK/blocker report with exact UI regions and proposed minimal fixes if needed.",
+      "threadId": "019f1caa-7740-7ad0-8a3a-13687742e890",
+      "threadTitle": "[ux-qa-rubric] cjk-visual",
+      "cwd": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys",
+      "worktree": {
+        "path": null,
+        "branch": null
+      },
+      "status": "reported"
+    },
+    {
+      "id": "D",
+      "name": "verification-hygiene",
+      "focus": "Build/lint/test and QA artifact hygiene, including generated/worktree exclusion problems from docs/UX_QA_루브릭.md",
+      "lens": "ownership",
+      "deliverable": "Repeatable verification commands and evidence explaining build status and lint failure source separation.",
+      "threadId": "019f1caa-a749-7560-904e-3ba83e3b116d",
+      "threadTitle": "[ux-qa-rubric] verification-hygiene",
+      "cwd": "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys",
+      "worktree": {
+        "path": null,
+        "branch": null
+      },
+      "status": "reported"
+    }
+  ],
+  "log": [
+    {
+      "ts": "2026-07-01T07:51:23.720Z",
+      "event": "created",
+      "detail": "team ux-qa-rubric"
+    },
+    {
+      "ts": "2026-07-01T07:51:34.039Z",
+      "event": "add-member",
+      "detail": "member A (area): Mobile/tablet scroll accessibility, viewport-height locks, overflow-hidden layout constraints, and table width behavior defined by docs/UX_QA_루브릭.md"
+    },
+    {
+      "ts": "2026-07-01T07:51:34.140Z",
+      "event": "add-member",
+      "detail": "member B (area): Search, status filter, pagination, detail-link, and API-to-screen consistency flows from docs/UX_QA_루브릭.md"
+    },
+    {
+      "ts": "2026-07-01T07:51:34.256Z",
+      "event": "add-member",
+      "detail": "member C (perspective): Korean/CJK visual precision, clipping, wrapping, chips/buttons, and information density from docs/UX_QA_루브릭.md"
+    },
+    {
+      "ts": "2026-07-01T07:51:34.356Z",
+      "event": "add-member",
+      "detail": "member D (ownership): Build/lint/test and QA artifact hygiene, including generated/worktree exclusion problems from docs/UX_QA_루브릭.md"
+    },
+    {
+      "ts": "2026-07-01T07:53:25.909Z",
+      "event": "bind-thread",
+      "detail": "member A -> thread 019f1caa-052b-7f50-b779-173c7cbe975e"
+    },
+    {
+      "ts": "2026-07-01T07:53:26.067Z",
+      "event": "bind-thread",
+      "detail": "member B -> thread 019f1caa-276e-7b20-a0a0-d5fa66ce1385"
+    },
+    {
+      "ts": "2026-07-01T07:53:26.259Z",
+      "event": "bind-thread",
+      "detail": "member C -> thread 019f1caa-7740-7ad0-8a3a-13687742e890"
+    },
+    {
+      "ts": "2026-07-01T07:53:26.457Z",
+      "event": "bind-thread",
+      "detail": "member D -> thread 019f1caa-a749-7560-904e-3ba83e3b116d"
+    },
+    {
+      "ts": "2026-07-01T07:57:25.206Z",
+      "event": "set-status",
+      "detail": "member D -> reported: verification hygiene assessment complete; report.md written"
+    },
+    {
+      "ts": "2026-07-01T07:57:43.927Z",
+      "event": "set-status",
+      "detail": "member B -> reported: dashboard-flows PASS evidence in artifacts/dashboard-flows"
+    },
+    {
+      "ts": "2026-07-01T07:57:48.249Z",
+      "event": "set-status",
+      "detail": "member A -> reported: responsive-access assessment complete; RED evidence and proposed patch scope written"
+    },
+    {
+      "ts": "2026-07-01T08:03:27.099Z",
+      "event": "set-status",
+      "detail": "member C -> reported: CJK visual current-state report complete: FAIL; evidence in artifacts/cjk-visual/cjk-visual-report.md"
+    }
+  ]
+}

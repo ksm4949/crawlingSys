@@ -1,0 +1,205 @@
+{
+  "baseUrl": "http://localhost:3000",
+  "capturedAt": "2026-07-01T07:56:59.058Z",
+  "api": {
+    "announcementsStatus": 200,
+    "summaryStatus": 200,
+    "total": 59,
+    "statusCounts": {
+      "CLOSED": 9,
+      "OPEN": 47,
+      "UPCOMING": 3
+    },
+    "summaryStatusCounts": {
+      "open_count": 47,
+      "upcoming_count": 3,
+      "closed_count": 9,
+      "new_count": 0,
+      "status_changed_count": 0
+    },
+    "keyword": {
+      "word": "대구",
+      "count": 3
+    },
+    "keywordApiCount": 3,
+    "keywordOpenApiCount": 2
+  },
+  "screen": {
+    "initial": {
+      "rowCount": 10,
+      "statuses": [
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "접수중"
+      ],
+      "titles": [
+        "[공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차",
+        "2026년 대구지역 스마트공장 구축(기초단계)지원 사업",
+        "[KG ICT] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(기초) 공고",
+        "2026년도 전남 지역특화형(식품, 바이오분야) 스마트공장 구축사업(고도화) 공고",
+        "[한화모멘텀] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "2026년 경북 지역특화형 스마트공장 보급∙확산사업 재공고",
+        "2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(고도화) 공고",
+        "2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(동일수준) 공고",
+        "[삼성전자] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고"
+      ],
+      "totalText": "사업공고 목록 총 59건",
+      "pagination": "1-10 / 59",
+      "firstLink": {
+        "text": "[공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차",
+        "href": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0096&pbancSn=2",
+        "target": "_blank",
+        "rel": "noreferrer"
+      }
+    },
+    "afterSearch": {
+      "rowCount": 3,
+      "statuses": [
+        "마감",
+        "접수중",
+        "접수중"
+      ],
+      "titles": [
+        "2026년 대구지역 스마트공장 구축(기초단계)지원 사업",
+        "[대구] AI솔루션 실증 지원(단일 실증)",
+        "[대구] 2026년 제조DX멘토단 활용지원사업(구축지도) 도입기업 모집 공고"
+      ],
+      "totalText": "사업공고 목록 총 3건",
+      "pagination": "1-3 / 3",
+      "firstLink": {
+        "text": "2026년 대구지역 스마트공장 구축(기초단계)지원 사업",
+        "href": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0109&pbancSn=1",
+        "target": "_blank",
+        "rel": "noreferrer"
+      }
+    },
+    "afterOpenFilter": {
+      "rowCount": 2,
+      "statuses": [
+        "접수중",
+        "접수중"
+      ],
+      "titles": [
+        "[대구] AI솔루션 실증 지원(단일 실증)",
+        "[대구] 2026년 제조DX멘토단 활용지원사업(구축지도) 도입기업 모집 공고"
+      ],
+      "totalText": "사업공고 목록 총 2건",
+      "pagination": "1-2 / 2",
+      "firstLink": {
+        "text": "[대구] AI솔루션 실증 지원(단일 실증)",
+        "href": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0077&pbancSn=1",
+        "target": "_blank",
+        "rel": "noreferrer"
+      }
+    },
+    "reset": {
+      "rowCount": 10,
+      "statuses": [
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "마감",
+        "접수중"
+      ],
+      "titles": [
+        "[공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차",
+        "2026년 대구지역 스마트공장 구축(기초단계)지원 사업",
+        "[KG ICT] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(기초) 공고",
+        "2026년도 전남 지역특화형(식품, 바이오분야) 스마트공장 구축사업(고도화) 공고",
+        "[한화모멘텀] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "2026년 경북 지역특화형 스마트공장 보급∙확산사업 재공고",
+        "2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(고도화) 공고",
+        "2026년도 강원 지역특화형(바이오헬스·식품) 스마트공장 구축사업(동일수준) 공고",
+        "[삼성전자] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고"
+      ],
+      "totalText": "사업공고 목록 총 59건",
+      "pagination": "1-10 / 59",
+      "firstLink": {
+        "text": "[공고] 2026년 소기업형 스마트공장 구축 지원사업 공고_2차",
+        "href": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0096&pbancSn=2",
+        "target": "_blank",
+        "rel": "noreferrer"
+      }
+    },
+    "afterNext": {
+      "rowCount": 10,
+      "statuses": [
+        "접수중",
+        "접수중",
+        "접수중",
+        "접수중",
+        "접수중",
+        "접수중",
+        "접수중",
+        "접수중",
+        "접수중",
+        "접수중"
+      ],
+      "titles": [
+        "[메가존] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[LG CNS] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[미라콤] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[포스코DX] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[LS일렉트릭] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[CJ올리브네트웍스] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[코오롱베니트] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[한솔PNS] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[한국네트웍스] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "[현대자동차 그룹] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고"
+      ],
+      "totalText": "사업공고 목록 총 59건",
+      "pagination": "11-20 / 59",
+      "firstLink": {
+        "text": "[메가존] 2026년도 상생형 인공지능 전환(AX) 선도모델 구축지원 사업 공고",
+        "href": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0117&pbancSn=1",
+        "target": "_blank",
+        "rel": "noreferrer"
+      }
+    }
+  },
+  "checks": {
+    "initialCountMatchesApi": true,
+    "summaryMatchesApi": true,
+    "searchCountMatchesApi": true,
+    "searchRowsMatchApiFirstPage": true,
+    "openFilterCountMatchesApi": true,
+    "openFilterRowsAreOpen": true,
+    "paginationMovesToSecondPage": true,
+    "detailLinkValid": true,
+    "noConsoleOrPageErrors": true,
+    "noFailedRequests": true
+  },
+  "runtime": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  "artifacts": [
+    "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\dashboard-flows\\dashboard-1440-initial.png",
+    "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\dashboard-flows\\dashboard-search-result.png",
+    "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\dashboard-flows\\dashboard-search-open-filter.png",
+    "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\dashboard-flows\\dashboard-pagination-page2.png",
+    "C:\\Users\\User\\Desktop\\자료\\마크인포\\codex\\crawling\\crawlingSys\\.omo\\teams\\team-0622e524\\artifacts\\dashboard-flows\\dashboard-flows-evidence.json"
+  ],
+  "overallPass": true,
+  "peerResponsiveAccessNote": {
+    "source": ".omo/teams/team-0622e524/artifacts/responsive-access/responsive-access-current-state.json",
+    "finding": "Peer capture recorded 0 announcements on http://127.0.0.1:3000/ at 2026-07-01T07:56:08.824Z.",
+    "reconciliation": "Rechecked both http://127.0.0.1:3000/api/announcements and http://localhost:3000/api/announcements after receiving peer finding; both returned 59 items. My browser evidence at 2026-07-01T07:56:59.058Z also showed 59 screen/API items. Treat peer 0-row state as a timing/wait-condition caveat for responsive capture, not a reproduced API/display inconsistency."
+  }
+}

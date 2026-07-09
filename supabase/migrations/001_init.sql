@@ -10,7 +10,6 @@ create table if not exists announcements (
   application_start_date date,
   application_end_date date,
   detail_url text not null unique,
-  support_amount_text text,
   first_seen_at timestamptz not null,
   last_seen_at timestamptz not null,
   status_changed_at timestamptz,
